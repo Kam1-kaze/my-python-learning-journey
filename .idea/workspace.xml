@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="88db05e6-5ccd-42d7-bb78-505db4460a79" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/PyCharm python learning.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.venv/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.venv/pyvenv.cfg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/10TH RANDOM..py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/11TH FUNCTIONS.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/12 scope resolution.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/9TH.  dictionaries.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/EIGTH, COLLECTIONS.lists, sets, and tuples.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ENCRYPTED AND DECRYPTED MESSAGE.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FIFTH. string indexing and formating.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FIRST WORK. data types, user input and gpa calc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FOURTH STRING METHODS. password and email validation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/KAMIKAZE.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MINI WORK ; - membership operators &amp; list comprehensions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MINI WORK;- Lambda Function &amp; match-case statements.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOP 1.class variables, inheritance,  multiple inheritance, super() .py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOP 2. polymorphism, duck typing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOP 3. static methods ⚡.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOP 4. class methods .py" afterPathEscaped="$PROJECT_DIR$/OOP 4. class methods 🏫.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOP 5. magic methods .py" afterPathEscaped="$PROJECT_DIR$/OOP 5. magic methods 🌟.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOP 6. @property ⚙️.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SECOND WORK. calcs and distances converter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SEVENTH, LOOP CON. nested.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SIXTH LOOPS. while,for &amp; nested.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/THIRD WORK. logical operators, conditional expressions .py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/banking app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chall.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/decorators  2.py" afterPathEscaped="$PROJECT_DIR$/decorators 🎊 2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/decorators  3.py" afterPathEscaped="$PROJECT_DIR$/decorators 🎊 3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/decorators .py" afterPathEscaped="$PROJECT_DIR$/decorators 🎊.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/exception handling  2.py" afterPathEscaped="$PROJECT_DIR$/exception handling 🚦 2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/exception handling .py" afterPathEscaped="$PROJECT_DIR$/exception handling 🚦.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hangman.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/incomplete working code.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/raw code.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/refined code.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/slot machine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/strawhat.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testing 2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ununderstood 2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ununderstood.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="2vDjErMBMOVYPXPWZ1oHGg179pN" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python tests.Python tests in chall.py.executor": "Run",
+    "Python.$AffectedModuleNames$.executor": "Run",
+    "Python.10TH RANDOM..executor": "Run",
+    "Python.9TH.  dictionaries.executor": "Run",
+    "Python.SEVENTH, LOOP CON. nested.executor": "Run",
+    "Python.chall.executor": "Run",
+    "Python.incomplete working code.executor": "Run",
+    "Python.python object oriented programming 1.executor": "Run",
+    "Python.python object oriented programming 2.executor": "Run",
+    "Python.python object oriented programming.executor": "Run",
+    "Python.raw code.executor": "Run",
+    "Python.refined code.executor": "Run",
+    "Python.script.executor": "Run",
+    "Python.slot machine.executor": "Run",
+    "Python.strawhat.executor": "Run",
+    "Python.testing 2.executor": "Run",
+    "Python.testing.executor": "Run",
+    "Python.ununderstood.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/USER/OneDrive/Documents/MY PROJECTS/coding/PyCharm python learning",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
+  }
+}]]></component>
+  <component name="RunManager" selected="Python.10TH RANDOM.">
+    <configuration name="10TH RANDOM." type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/10TH RANDOM..py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="11TH FUNCTIONS" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/11TH FUNCTIONS.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="9TH.  dictionaries" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/9TH.  dictionaries.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="EIGTH, COLLECTIONS.lists, sets, and tuples" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/EIGTH, COLLECTIONS.lists, sets, and tuples.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="FIFTH. string indexing and formating" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/FIFTH. string indexing and formating.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="FIRST WORK. data types, user input and gpa calc" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/FIRST WORK. data types, user input and gpa calc.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="FOURTH STRING METHODS. password and email validation" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/FOURTH STRING METHODS. password and email validation.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="KAMIKAZE" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/KAMIKAZE.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="MINI WORK ; - membership operators &amp; list comprehensions" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/MINI WORK ; - membership operators &amp; list comprehensions.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="MINI WORK;- Lambda Function &amp; match-case statements" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/MINI WORK;- Lambda Function &amp; match-case statements.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="SECOND WORK. calcs and distances converter" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/SECOND WORK. calcs and distances converter.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="SEVENTH, LOOP CON. nested" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/SEVENTH, LOOP CON. nested.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="SIXTH LOOPS. while,for &amp; nested" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/SIXTH LOOPS. while,for &amp; nested.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="THIRD WORK. logical operators, conditional expressions " type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/THIRD WORK. logical operators, conditional expressions .py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="chall" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/chall.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="testing 2" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PyCharm python learning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/testing 2.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Python.10TH RANDOM." />
+      <item itemvalue="Python.11TH FUNCTIONS" />
+      <item itemvalue="Python.9TH.  dictionaries" />
+      <item itemvalue="Python.EIGTH, COLLECTIONS.lists, sets, and tuples" />
+      <item itemvalue="Python.FIFTH. string indexing and formating" />
+      <item itemvalue="Python.FIRST WORK. data types, user input and gpa calc" />
+      <item itemvalue="Python.FOURTH STRING METHODS. password and email validation" />
+      <item itemvalue="Python.KAMIKAZE" />
+      <item itemvalue="Python.MINI WORK ; - membership operators &amp; list comprehensions" />
+      <item itemvalue="Python.MINI WORK;- Lambda Function &amp; match-case statements" />
+      <item itemvalue="Python.SECOND WORK. calcs and distances converter" />
+      <item itemvalue="Python.SEVENTH, LOOP CON. nested" />
+      <item itemvalue="Python.SIXTH LOOPS. while,for &amp; nested" />
+      <item itemvalue="Python.THIRD WORK. logical operators, conditional expressions " />
+      <item itemvalue="Python.chall" />
+      <item itemvalue="Python.testing 2" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.testing 2" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-d9fa9deec7cb-d902c0275401-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-252.23892.515" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="88db05e6-5ccd-42d7-bb78-505db4460a79" name="Changes" comment="" />
+      <created>1743686429817</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1743686429817</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
